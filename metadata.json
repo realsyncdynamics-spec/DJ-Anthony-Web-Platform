@@ -1,0 +1,10 @@
+{
+  "name": "Anthony Rother — Electro Studio & Broadcast Hub",
+  "description": "Offizielle Künstler-Plattform, Live-Broadcast-Studio, YouTube-Video-Hub, SoundCloud-Deck und Diskografie-Archiv für den deutschen Electro-Pionier Anthony Rother (PSI49NET / Datapunk).",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
